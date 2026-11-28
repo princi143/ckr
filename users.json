@@ -1,0 +1,14 @@
+{
+  "officer1": {
+    "password_hash": "aa0e5395124296eacf9b728b9bb6a313$e9ab98be450d8403ac08930c959f1dc770fc60040a8ae33a062214dee26ae934",
+    "role": "officer",
+    "display_name": "Officer on Duty",
+    "must_change_password": false
+  },
+  "commander": {
+    "password_hash": "c92869eab160b54ddf2bdf0ec215b7a5$ada49c6e6fd0037b1d6047616dc8de75b8348ad5e1d29c809a580e4bdd4d3f42",
+    "role": "commander",
+    "display_name": "Sector Commander",
+    "must_change_password": true
+  }
+}

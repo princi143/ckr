@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+footage/degraded/
+footage/uploads/
+# raw video files uploaded via /api/upload get saved into footage/ with a
+# job-id filename (hex) and whatever extension the upload had -- ignore those
+# but keep the checked-in test/demo clips. Covers every extension in
+# config.SUPPORTED_VIDEO_EXT, not just .mp4 (a gap that let stray .avi/.mov/
+# .mkv test uploads slip into `git status` as untracked files during manual
+# testing).
+footage/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]*.mp4
+footage/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]*.avi
+footage/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]*.mov
+footage/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]*.mkv
+processed/*.mp4
+reports/*.csv
+models/*.pt
+models/*.task
+*.log
+venv/
+# ground-truth-annotation frame dumps are large and mostly throwaway once
+# labeled (the annotations.json is what matters) -- the small vtest_demo
+# set is kept intentionally as a worked example, everything else is not.
+tests/ground_truth/*/frames/
+!tests/ground_truth/vtest_demo/frames/
